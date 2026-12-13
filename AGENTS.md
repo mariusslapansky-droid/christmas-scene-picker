@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Order redesign
+- Keep the order preview in the home route and package definitions in `src/lib/order.ts` so displayed prices and summaries share one source.
+- This project is a standalone visual redesign; do not submit payments or orders to the original website without an explicit integration request and verified integration details.
+- Use semantic Christmas theme tokens in `src/styles.css`; keep interactive selections keyboard-accessible and usable on phones.
